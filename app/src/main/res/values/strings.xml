@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Flight Itinerary</string>
+    <string name="flight">Flight</string>
+    <string name="sk123">SK123</string>
+    <string name="departure">Departure</string>
+    <string name="mel">MEL</string>
+    <string name="_10_30_am">10:30 AM</string>
+    <string name="arrival">Arrival</string>
+    <string name="syd">SYD</string>
+    <string name="_11_45_am">11:45 AM</string>
+</resources>
